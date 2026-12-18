@@ -1,16 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
-  <rect width="96" height="96" rx="20" fill="#f8f8f6"/>
-  <g fill="none" stroke="#c46a46" stroke-width="6" stroke-linecap="square">
-    <path d="M23 22H15V74H23M73 22H81V74H73"/>
-  </g>
-  <text x="29" y="62" fill="#202a35" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="-3">CS</text>
-  <rect x="76" y="65" width="5" height="12" rx="1" fill="#c46a46"/>
-  <style>
-    @media (prefers-color-scheme: dark) {
-      rect:first-child { fill: #171d24; }
-      text { fill: #f1f0eb; }
-      g { stroke: #8bc4d3; }
-      rect:last-child { fill: #8bc4d3; }
-    }
-  </style>
+  <rect width="96" height="96" rx="20" fill="#171d24"/>
+  <path d="M29 27 15 48 29 69M67 27 81 48 67 69" fill="none" stroke="#8bc4d3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="29" y="59" fill="#f1f0eb" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="-3">CS</text>
 </svg>
