@@ -21,6 +21,9 @@ const {
   readingTime = 1,
 } = Astro.props;
 
+const slugify = (value: string) =>
+  value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
 const dateFormatter = new Intl.DateTimeFormat("pt-BR", {
   day: "2-digit",
   month: "long",
@@ -32,7 +35,7 @@ const dateFormatter = new Intl.DateTimeFormat("pt-BR", {
   <article class="article-page">
     <header class="article-header">
       <a class="back-link" href="/artigos/">← Todos os artigos</a>
-      <p class="article-category">{category}</p>
+      <a class="article-category" href={`/categorias/${slugify(category)}/`}>{category} <span aria-hidden="true">↗</span></a>
       <h1>{title}</h1>
       <p class="article-description">{description}</p>
       <div class="article-meta">
@@ -70,7 +73,7 @@ const dateFormatter = new Intl.DateTimeFormat("pt-BR", {
   .article-header { max-width: 850px; margin: 0 auto 72px; }
   .back-link { display: inline-block; color: var(--text-muted); font-size: 15px; margin-bottom: 54px; }
   .back-link:hover, .article-aside a:hover { color: var(--accent); }
-  .article-category { color: var(--accent); font: 12px var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+  .article-category { display: flex; width: fit-content; margin-top: 48px; align-items: center; gap: 8px; color: var(--accent); font: 12px var(--font-mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; }\n  .article-category:hover { color: var(--text); }\n  .article-category span { font-size: 14px; }
   h1 { font: 400 clamp(42px, 6vw, 72px)/1.08 var(--font-editorial); letter-spacing: -.025em; margin: 20px 0; max-width: 850px; }
   .article-description { color: var(--text-muted); font-size: clamp(17px, 2vw, 20px); line-height: 1.7; max-width: 720px; }
   .article-meta { display: flex; flex-wrap: wrap; gap: 10px; color: var(--text-muted); font-size: 14px; margin-top: 28px; }
