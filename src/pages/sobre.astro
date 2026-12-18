@@ -1,0 +1,61 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Sobre — Construindo Sistemas"
+  description="Conheça a proposta do Construindo Sistemas e seu autor, Junio Albino."
+>
+  <article class="about-page">
+    <header class="about-header">
+      <p class="eyebrow">SOBRE O PROJETO · SOBRE O AUTOR</p>
+      <h1>Engenharia também é <em>uma forma de pensar.</em></h1>
+      <p class="lead">Construindo Sistemas é um espaço para organizar ideias, aprofundar fundamentos e compartilhar reflexões sobre a construção de software.</p>
+    </header>
+
+    <div class="about-body">
+      <section>
+        <p class="section-label">01 — A PUBLICAÇÃO</p>
+        <h2>Mais do que fazer funcionar.</h2>
+        <p>Desenvolver software envolve compreender problemas, negociar restrições, avaliar alternativas e tomar decisões que continuarão produzindo efeitos muito depois da primeira entrega.</p>
+        <p>Este blog parte dessa perspectiva. A proposta é explorar os fundamentos da engenharia de software, discutir arquitetura e registrar aprendizados que ajudem a construir sistemas mais compreensíveis, confiáveis e sustentáveis.</p>
+      </section>
+      <section>
+        <p class="section-label">02 — O AUTOR</p>
+        <h2>Experiência, estudo e curiosidade.</h2>
+        <p>Sou Junio Albino, engenheiro de software. Ao longo da minha trajetória, trabalhei com desenvolvimento de produtos e sistemas em diferentes contextos, acompanhando desafios de qualidade, integração, escala e evolução tecnológica.</p>
+        <p>O espaço também funciona como um caderno público de estudos: uma oportunidade de revisitar conceitos, confrontar teoria com prática e compartilhar conclusões de forma clara.</p>
+      </section>
+      <section class="about-principles">
+        <p class="section-label">03 — PRINCÍPIOS EDITORIAIS</p>
+        <ul>
+          <li>Fundamentos antes de modismos.</li>
+          <li>Exemplos concretos conectados à teoria.</li>
+          <li>Trade-offs e contexto, em vez de receitas universais.</li>
+          <li>Aprendizado contínuo e revisão de ideias.</li>
+        </ul>
+      </section>
+    </div>
+    <a class="back-link" href="/artigos/">Explore os artigos <span aria-hidden="true">→</span></a>
+  </article>
+</BaseLayout>
+
+<style>
+  .about-page { padding: 78px var(--page-padding) 110px; }
+  .about-header { max-width: 900px; margin: 0 auto 82px; }
+  .eyebrow, .section-label { color: var(--accent); font: 10px var(--font-mono); letter-spacing: .08em; }
+  h1 { max-width: 850px; margin: 24px 0; font: 400 clamp(48px, 7vw, 78px)/1.05 var(--font-editorial); letter-spacing: -.025em; }
+  h1 em { color: var(--accent); font-weight: 400; }
+  .lead { max-width: 700px; color: var(--text-muted); font-size: 19px; line-height: 1.8; }
+  .about-body { max-width: 900px; margin: 0 auto; display: grid; gap: 62px; }
+  .about-body section { display: grid; grid-template-columns: .7fr 1.3fr; column-gap: 48px; align-items: start; }
+  .section-label { margin: 9px 0; }
+  h2 { margin: 0 0 18px; font: 400 36px/1.2 var(--font-editorial); }
+  .about-body section > p:not(.section-label), .about-principles li { grid-column: 2; color: var(--text-muted); font-size: 15px; line-height: 1.9; }
+  .about-body section h2 { grid-column: 2; }
+  .about-principles ul { grid-column: 2; margin: 0; padding-left: 20px; }
+  .about-principles li { margin: 8px 0; }
+  .back-link { display: block; max-width: 900px; margin: 75px auto 0; color: var(--text); font-size: 13px; font-weight: 600; }
+  .back-link span { color: var(--accent); margin-left: 8px; }
+  @media (max-width: 700px) { .about-page { padding: 55px 7% 80px; } .about-header { margin-bottom: 58px; } .about-body { gap: 48px; } .about-body section { grid-template-columns: 1fr; gap: 12px; } .about-body section > * { grid-column: 1 !important; } h2 { font-size: 31px; } }
+</style>
