@@ -3,13 +3,13 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
 
-const articles = await getCollection("artigos", ({ data }) => !data.draft);
-const slugify = (value: string) =>
-  value.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+export async function getStaticPaths() {
+  const articles = await getCollection("artigos", ({ data }) => !data.draft);
+  const slugify = (value: string) =>
+    value.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-const categories = [...new Set(articles.map((article) => article.data.category))];
+  const categories = [...new Set(articles.map((article) => article.data.category))];
 
-export function getStaticPaths() {
   return categories.map((category) => ({
     params: { slug: slugify(category) },
     props: {
