@@ -14,7 +14,6 @@ const artigos = defineCollection({
     category: z.string(),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
-    sample: z.boolean().default(false),
     cover: z.string().optional(),
     coverAlt: z.string().optional(),
   }),

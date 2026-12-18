@@ -27,7 +27,7 @@ const readingTime = (body: string) =>
         <ArticleCard
           title={article.data.title}
           description={article.data.description}
-          href={`/artigos/${article.slug}/`}
+          href={`/artigos/${article.id}/`}
           category={article.data.category}
           pubDate={article.data.pubDate}
           readingTime={readingTime(article.body ?? "")}

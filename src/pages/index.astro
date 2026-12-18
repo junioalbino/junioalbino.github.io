@@ -51,7 +51,7 @@ const categories = [...new Set(articles.map((article) => article.data.category))
       <ArticleCard
         title={featured.data.title}
         description={featured.data.description}
-        href={`/artigos/${featured.slug}/`}
+        href={`/artigos/${featured.id}/`}
         category={featured.data.category}
         pubDate={featured.data.pubDate}
         readingTime={readingTime(featured.body ?? "")}
@@ -73,7 +73,7 @@ const categories = [...new Set(articles.map((article) => article.data.category))
           <ArticleCard
             title={article.data.title}
             description={article.data.description}
-            href={`/artigos/${article.slug}/`}
+            href={`/artigos/${article.id}/`}
             category={article.data.category}
             pubDate={article.data.pubDate}
             readingTime={readingTime(article.body ?? "")}
