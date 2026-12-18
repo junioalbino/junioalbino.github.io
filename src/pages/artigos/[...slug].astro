@@ -4,7 +4,6 @@ import ArticleLayout from "../../layouts/ArticleLayout.astro";
 
 export async function getStaticPaths() {
   const articles = await getCollection("artigos", ({ data }) => !data.draft);
-
   return articles.map((article) => ({
     params: { slug: article.slug },
     props: { article },
@@ -13,10 +12,7 @@ export async function getStaticPaths() {
 
 const { article } = Astro.props;
 const { Content } = await render(article);
-const readingTime = Math.max(
-  1,
-  Math.ceil((article.body ?? "").trim().split(/\s+/).length / 220),
-);
+const readingTime = Math.max(1, Math.ceil((article.body ?? "").trim().split(/\\s+/).length / 220));
 ---
 
 <ArticleLayout
@@ -27,6 +23,7 @@ const readingTime = Math.max(
   category={article.data.category}
   tags={article.data.tags}
   readingTime={readingTime}
+  sample={article.data.sample}
 >
   <Content />
 </ArticleLayout>
