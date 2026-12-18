@@ -1,0 +1,49 @@
+
+<footer class="site-footer">
+  <a class="footer-brand" href="/">
+    Construindo Sistemas<span>.</span>
+  </a>
+
+  <span>Um projeto de Junio Albino · {new Date().getFullYear()}</span>
+
+  <a
+    href="https://github.com/junioalbino"
+    target="_blank"
+    rel="noreferrer"
+  >
+    GitHub ↗
+  </a>
+</footer>
+
+<style>
+  .site-footer {
+    padding: 30px var(--page-padding);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-top: 1px solid var(--border);
+  }
+
+  .footer-brand {
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .footer-brand span { color: var(--accent); }
+
+  .site-footer > span,
+  .site-footer > a:last-child {
+    color: var(--text-muted);
+    font-size: 11px;
+  }
+
+  .site-footer a:hover { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    .site-footer {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>

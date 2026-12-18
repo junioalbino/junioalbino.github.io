@@ -1,309 +1,653 @@
 
 ---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
 const topics = [
   {
     number: "01",
     name: "Engenharia de Software",
     description: "Fundamentos, processos, qualidade e evolução de software.",
+    tags: ["Fundamentos", "Processos", "Qualidade"],
   },
   {
     number: "02",
     name: "Arquitetura de Software",
     description: "Decisões arquiteturais, sistemas distribuídos e escalabilidade.",
+    tags: ["Arquitetura", "Distribuição", "Escalabilidade"],
   },
   {
     number: "03",
     name: "Tecnologia e Prática",
     description: "Experiências, ferramentas e soluções para problemas reais.",
+    tags: ["Desenvolvimento", "Cloud", "Prática"],
   },
 ];
 ---
 
-<!doctype html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f8f8f6" />
-    <meta
-      name="description"
-      content="Construindo Sistemas — fundamentos, arquitetura e práticas de engenharia de software."
-    />
-    <title>Construindo Sistemas — Engenharia de Software</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"
-      rel="stylesheet"
-    />
-  </head>
+<BaseLayout>
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">
+        <span></span>
+        ENGENHARIA DE SOFTWARE · APRENDIZADO CONTÍNUO
+      </p>
 
-  <body>
-    <header class="site-header">
-      <a class="brand" href="/" aria-label="Construindo Sistemas - início">
-        <span class="brand-mark">CS<span>.</span></span>
-        <span class="brand-name">Construindo Sistemas</span>
-      </a>
+      <h1>
+        Construir software é também
+        <em>construir conhecimento.</em>
+      </h1>
 
-      <nav aria-label="Navegação principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#temas">Temas</a>
-        <a href="#artigos">Artigos</a>
-        <a class="github-link" href="https://github.com/junioalbino" target="_blank" rel="noreferrer">
-          GitHub ↗
+      <p class="hero-description">
+        Um espaço para explorar fundamentos, discutir arquitetura e compartilhar
+        experiências sobre a construção de sistemas de software.
+      </p>
+
+      <div class="hero-actions">
+        <a class="primary-link" href="#artigos">
+          Explore os artigos <span>→</span>
         </a>
-      </nav>
-    </header>
+        <a class="secondary-link" href="#sobre">Conheça o projeto</a>
+      </div>
+    </div>
 
-    <main>
-      <section class="hero">
-        <div class="hero-content">
-          <p class="eyebrow"><span></span> ENGENHARIA DE SOFTWARE · APRENDIZADO CONTÍNUO</p>
-          <h1>Construir software é também <em>construir conhecimento.</em></h1>
-          <p class="hero-description">
-            Um espaço para explorar fundamentos, discutir arquitetura e compartilhar
-            experiências sobre a construção de sistemas de software.
-          </p>
-          <a class="text-link" href="#artigos">
-            Explore os artigos <span>→</span>
-          </a>
-        </div>
+    <div class="hero-visual">
+      <div class="visual-heading">
+        <span>ENGINEERING NOTES</span>
+        <span>001 — ∞</span>
+      </div>
 
-        <div class="hero-note" aria-hidden="true">
-          <div class="note-top">NOTAS DE ENGENHARIA <span>01—∞</span></div>
-          <div class="code-art">
-            <span class="code-muted">01</span> <span class="code-purple">function</span> construir() {<br />
-            <span class="code-muted">02</span> &nbsp;&nbsp;<span class="code-blue">const</span> ideias = estudar();<br />
-            <span class="code-muted">03</span> &nbsp;&nbsp;<span class="code-blue">const</span> sistemas = aplicar(ideias);<br />
-            <span class="code-muted">04</span> &nbsp;&nbsp;<span class="code-purple">return</span> evoluir(sistemas);<br />
-            <span class="code-muted">05</span> }
+      <div class="visual-grid" aria-hidden="true">
+        <div class="grid-line horizontal"></div>
+        <div class="grid-line vertical"></div>
+
+        <div class="diagram-node node-one"><span>01</span> IDEIAS</div>
+        <div class="diagram-node node-two"><span>02</span> DECISÕES</div>
+        <div class="diagram-node node-three"><span>03</span> SISTEMAS</div>
+
+        <div class="diagram-connection connection-one"></div>
+        <div class="diagram-connection connection-two"></div>
+
+        <div class="diagram-center">CS<span>.</span></div>
+      </div>
+
+      <div class="visual-footer">
+        <span>INVESTIGAR</span>
+        <span>→</span>
+        <span>COMPREENDER</span>
+        <span>→</span>
+        <span>CONSTRUIR</span>
+      </div>
+    </div>
+
+    <span class="hero-index">01 / UM ESPAÇO EM CONSTRUÇÃO</span>
+  </section>
+
+  <section class="intro section" id="sobre">
+    <div class="section-label">01 — PROPÓSITO</div>
+
+    <div class="intro-content">
+      <h2>
+        Conhecimento técnico se constrói com
+        <em>investigação e prática.</em>
+      </h2>
+
+      <p>
+        Este blog nasce da vontade de revisitar conceitos, aprofundar ideias
+        e registrar aprendizados sobre engenharia de software. Mais do que
+        reunir tutoriais, a proposta é compreender os problemas, investigar
+        alternativas e refletir sobre as decisões envolvidas na construção
+        de sistemas.
+      </p>
+
+      <p>
+        Os textos combinam fundamentos teóricos, exemplos práticos e
+        experiências de engenharia.
+      </p>
+
+      <span class="author">— Junio Albino, engenheiro de software</span>
+    </div>
+  </section>
+
+  <section class="topics section" id="temas">
+    <div class="section-heading">
+      <div>
+        <div class="section-label">02 — EXPLORAÇÃO</div>
+        <h2>Temas em construção</h2>
+      </div>
+
+      <span class="section-aside">ÁREAS DE INTERESSE</span>
+    </div>
+
+    <div class="topic-list">
+      {topics.map((topic) => (
+        <article class="topic">
+          <span class="topic-number">{topic.number}</span>
+
+          <div class="topic-main">
+            <h3>{topic.name}</h3>
+            <p>{topic.description}</p>
+
+            <div class="topic-tags">
+              {topic.tags.map((tag) => <span>{tag}</span>)}
+            </div>
           </div>
-          <div class="note-bottom">CURIOSIDADE → ESTUDO → PRÁTICA</div>
-        </div>
 
-        <div class="hero-index">01 / UM ESPAÇO EM CONSTRUÇÃO</div>
-      </section>
+          <span class="topic-arrow" aria-hidden="true">↗</span>
+        </article>
+      ))}
+    </div>
+  </section>
 
-      <section class="intro section" id="sobre">
-        <div class="section-label">01 — PROPÓSITO</div>
-        <div class="intro-content">
-          <h2>Conhecimento técnico se constrói com <em>investigação e prática.</em></h2>
-          <p>
-            Este blog nasce da vontade de revisitar conceitos, aprofundar ideias
-            e registrar aprendizados sobre engenharia de software. Mais do que
-            reunir tutoriais, a proposta é compreender os problemas, investigar
-            alternativas e refletir sobre as decisões envolvidas na construção
-            de sistemas.
-          </p>
-          <p>
-            Os textos combinam fundamentos teóricos, exemplos práticos e
-            experiências de engenharia.
-          </p>
-          <span class="author">— Junio Albino, engenheiro de software</span>
-        </div>
-      </section>
+  <section class="articles section" id="artigos">
+    <div class="section-heading">
+      <div>
+        <div class="section-label">03 — PUBLICAÇÕES</div>
+        <h2>Artigos e reflexões</h2>
+      </div>
 
-      <section class="topics section" id="temas">
-        <div class="section-heading">
-          <div>
-            <div class="section-label">02 — EXPLORAÇÃO</div>
-            <h2>Temas em construção</h2>
-          </div>
-          <span class="section-aside">ÁREAS DE INTERESSE</span>
-        </div>
+      <span class="section-aside">PRIMEIRA COLEÇÃO EM PREPARAÇÃO</span>
+    </div>
 
-        <div class="topic-list">
-          {topics.map((topic) => (
-            <article class="topic">
-              <span class="topic-number">{topic.number}</span>
-              <h3>{topic.name}</h3>
-              <p>{topic.description}</p>
-              <span class="topic-arrow">↗</span>
-            </article>
-          ))}
-        </div>
-      </section>
+    <div class="empty-state">
+      <span class="empty-icon" aria-hidden="true">✳</span>
 
-      <section class="articles section" id="artigos">
-        <div class="section-heading">
-          <div>
-            <div class="section-label">03 — PUBLICAÇÕES</div>
-            <h2>Artigos e reflexões</h2>
-          </div>
-          <span class="section-aside">PRIMEIRA COLEÇÃO EM PREPARAÇÃO</span>
-        </div>
+      <h3>As primeiras ideias estão tomando forma.</h3>
 
-        <div class="empty-state">
-          <span class="empty-icon">✳</span>
-          <h3>As primeiras ideias estão tomando forma.</h3>
-          <p>
-            Os primeiros artigos serão dedicados aos fundamentos da engenharia
-            de software, com referências ao trabalho de Pressman e aplicações
-            em cenários reais.
-          </p>
-          <span class="empty-caption">EM BREVE · ENGENHARIA DE SOFTWARE</span>
-        </div>
-      </section>
+      <p>
+        Os primeiros artigos serão dedicados aos fundamentos da engenharia
+        de software, com referências à obra de Pressman e aplicações
+        em cenários reais.
+      </p>
 
-      <section class="closing">
-        <p>UM CONVITE À REFLEXÃO</p>
-        <h2>Entender melhor.<br /><em>Construir melhor.</em></h2>
-      </section>
-    </main>
+      <span class="empty-caption">
+        EM BREVE · ENGENHARIA DE SOFTWARE
+      </span>
+    </div>
+  </section>
 
-    <footer class="site-footer">
-      <a class="footer-brand" href="/">Construindo Sistemas<span>.</span></a>
-      <span>Um projeto de Junio Albino · 2026</span>
-      <a href="https://github.com/junioalbino" target="_blank" rel="noreferrer">GitHub ↗</a>
-    </footer>
-  </body>
-</html>
+  <section class="closing">
+    <p>UM CONVITE À REFLEXÃO</p>
+
+    <h2>
+      Entender melhor.<br />
+      <em>Construir melhor.</em>
+    </h2>
+
+    <span>CONSTRUINDO SISTEMAS · DESDE 2026</span>
+  </section>
+</BaseLayout>
 
 <style>
-  :root {
-    font-family: "DM Sans", sans-serif;
-    color: #202a35;
-    background: #f8f8f6;
-    font-synthesis: none;
-    text-rendering: optimizeLegibility;
-    scroll-behavior: smooth;
+  /*
+   * Identidade cromática:
+   * Claro: terracota.
+   * Escuro: azul técnico.
+   */
+  :global(:root[data-theme="dark"]) {
+    --accent: #8bc4d3;
+    --accent-hover: #acdce7;
   }
-
-  * { box-sizing: border-box; }
-
-  body { margin: 0; }
-
-  a { color: inherit; text-decoration: none; }
-
-  .site-header {
-    height: 82px;
-    padding: 0 8%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-bottom: 1px solid #e8e8e3;
-  }
-
-  .brand { display: flex; align-items: center; gap: 12px; }
-  .brand-mark { font-size: 22px; font-weight: 700; letter-spacing: -2px; }
-  .brand-mark span, .footer-brand span { color: #d76c42; }
-  .brand-name { font-size: 14px; font-weight: 600; }
-
-  nav { display: flex; align-items: center; gap: 34px; }
-  nav a { font-size: 13px; color: #626b73; }
-  nav a:hover, .site-footer a:hover { color: #d76c42; }
-  nav .github-link { color: #202a35; font-weight: 600; }
 
   .hero {
-    min-height: 590px;
-    padding: 110px 12% 80px;
+    min-height: 570px;
+    padding: 90px var(--page-padding) 85px;
     position: relative;
     display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-columns: 1.1fr 0.9fr;
     align-items: center;
-    gap: 70px;
-    background: #f1f1ed;
+    gap: 65px;
+    background: var(--surface);
+    overflow: hidden;
   }
 
-  .eyebrow, .section-label, .section-aside, .hero-index,
-  .note-top, .note-bottom, .empty-caption, .closing > p {
-    font-family: "DM Mono", monospace;
+  .eyebrow,
+  .section-label,
+  .section-aside,
+  .hero-index,
+  .visual-heading,
+  .visual-footer,
+  .empty-caption,
+  .closing > p,
+  .closing > span {
+    font-family: var(--font-mono);
     font-size: 10px;
     letter-spacing: 1px;
   }
 
-  .eyebrow { color: #727a7e; display: flex; align-items: center; gap: 10px; }
-  .eyebrow span { width: 7px; height: 7px; border-radius: 50%; background: #d76c42; }
+  .eyebrow {
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
 
-  h1, h2, .closing h2 {
-    font-family: "Newsreader", Georgia, serif;
+  .eyebrow > span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-editorial);
     font-weight: 400;
-    letter-spacing: -1.8px;
+    letter-spacing: normal;
   }
 
-  .hero h1 { font-size: clamp(46px, 5vw, 68px); line-height: 1.06; max-width: 650px; margin: 30px 0 24px; }
-  h1 em, h2 em { color: #b85f3e; font-weight: 400; }
+  h1 {
+    font-size: clamp(44px, 4.5vw, 68px);
+    line-height: 1.08;
+    max-width: 650px;
+    margin: 30px 0 24px;
+  }
 
-  .hero-description { max-width: 500px; color: #697178; font-size: 15px; line-height: 1.9; }
-  .text-link { display: inline-flex; gap: 18px; margin-top: 26px; font-size: 13px; font-weight: 700; }
-  .text-link span { color: #c46a46; font-size: 18px; }
+  h1 em,
+  h2 em {
+    color: var(--accent);
+    font-weight: 400;
+  }
 
-  .hero-note {
-    background: #202a35;
+  .hero-description {
+    max-width: 520px;
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+  }
+
+  .primary-link {
+    display: inline-flex;
+    gap: 18px;
+    align-items: center;
+    background: var(--text);
+    color: var(--background);
+    padding: 14px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 180ms ease, color 180ms ease;
+  }
+
+  .primary-link:hover {
+    background: var(--accent);
+    color: #202a35;
+  }
+
+  .primary-link span {
+    font-size: 18px;
+  }
+
+  .secondary-link {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .secondary-link:hover {
+    color: var(--accent);
+  }
+
+  /* Diagrama técnico */
+
+  .hero-visual {
+    background: var(--code-background);
+    color: var(--code-text);
+    padding: 24px;
+    box-shadow: 16px 16px 0 color-mix(in srgb, var(--accent) 25%, transparent);
+  }
+
+  .visual-heading,
+  .visual-footer {
+    display: flex;
+    justify-content: space-between;
+    color: #9ca8ad;
+    font-size: 9px;
+  }
+
+  .visual-grid {
+    height: 235px;
+    position: relative;
+    margin: 20px 0;
+    display: grid;
+    place-items: center;
+    background-image: radial-gradient(#82929b35 1px, transparent 1px);
+    background-size: 18px 18px;
+    overflow: hidden;
+  }
+
+  .grid-line {
+    position: absolute;
+    background: #82929b25;
+  }
+
+  .horizontal {
+    width: 100%;
+    height: 1px;
+    top: 50%;
+  }
+
+  .vertical {
+    height: 100%;
+    width: 1px;
+    left: 50%;
+  }
+
+  .diagram-node {
+    position: absolute;
+    z-index: 2;
+    padding: 9px 12px;
+    background: #293744;
+    border: 1px solid #52616b;
     color: #e9ecec;
-    padding: 28px;
-    min-height: 240px;
-    box-shadow: 18px 18px 0 #deded7;
+    font: 9px var(--font-mono);
+    letter-spacing: 1px;
   }
 
-  .note-top, .note-bottom { color: #9ca8ad; display: flex; justify-content: space-between; }
-  .code-art { font: 12px/2.3 "DM Mono", monospace; margin: 32px 0; white-space: nowrap; }
-  .code-muted { color: #71818a; }
-  .code-purple { color: #d5a4d4; }
-  .code-blue { color: #8bc4d3; }
+  .diagram-node span {
+    color: var(--accent);
+    margin-right: 5px;
+  }
 
-  .hero-index { position: absolute; bottom: 28px; left: 12%; color: #929995; }
+  .node-one {
+    top: 18px;
+    left: 8%;
+  }
 
-  .section { padding: 110px 12%; }
-  .intro { display: grid; grid-template-columns: 0.55fr 1.45fr; gap: 50px; }
-  .section-label { color: #b36a4d; }
-  .intro h2 { font-size: clamp(36px, 4vw, 48px); line-height: 1.15; max-width: 650px; margin: 0 0 28px; }
-  .intro-content p { color: #697178; font-size: 15px; line-height: 1.95; max-width: 670px; }
-  .author { display: block; margin-top: 30px; font-size: 12px; color: #38434c; font-weight: 600; }
+  .node-two {
+    top: 18px;
+    right: 8%;
+  }
 
-  .topics { background: #f1f1ed; }
-  .section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 42px; }
-  .section-heading h2 { font-size: 42px; margin: 16px 0 0; }
-  .section-aside { color: #929995; }
-  .topic-list { border-top: 1px solid #dcded8; }
+  .node-three {
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .diagram-center {
+    z-index: 2;
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #202a35;
+    border: 1px solid var(--accent);
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -2px;
+  }
+
+  .diagram-center span {
+    color: var(--accent);
+  }
+
+  .diagram-connection {
+    position: absolute;
+    width: 1px;
+    height: 65px;
+    background: color-mix(in srgb, var(--accent) 55%, transparent);
+  }
+
+  .connection-one {
+    top: 57px;
+    left: 27%;
+    transform: rotate(-35deg);
+  }
+
+  .connection-two {
+    top: 57px;
+    right: 27%;
+    transform: rotate(35deg);
+  }
+
+  .hero-index {
+    position: absolute;
+    bottom: 25px;
+    left: var(--page-padding);
+    color: var(--text-muted);
+  }
+
+  /* Seções */
+
+  .section {
+    padding: 100px var(--page-padding);
+  }
+
+  .section-label {
+    color: var(--accent);
+  }
+
+  .intro {
+    display: grid;
+    grid-template-columns: 0.55fr 1.45fr;
+    gap: 50px;
+  }
+
+  .intro h2 {
+    font-size: clamp(36px, 3.5vw, 48px);
+    line-height: 1.2;
+    max-width: 700px;
+    margin: 0 0 28px;
+  }
+
+  .intro-content p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.95;
+    max-width: 700px;
+  }
+
+  .author {
+    display: block;
+    margin-top: 30px;
+    font-size: 12px;
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  /* Temas */
+
+  .topics {
+    background: var(--surface);
+  }
+
+  .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 42px;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(34px, 3.2vw, 42px);
+    margin: 16px 0 0;
+  }
+
+  .section-aside {
+    color: var(--text-muted);
+  }
+
+  .topic-list {
+    border-top: 1px solid var(--border);
+  }
+
   .topic {
     display: grid;
-    grid-template-columns: 60px 1fr 1.1fr 20px;
+    grid-template-columns: 60px 1fr 20px;
     gap: 20px;
     align-items: center;
-    padding: 26px 0;
-    border-bottom: 1px solid #dcded8;
-  }
-  .topic-number { font: 11px "DM Mono", monospace; color: #b36a4d; }
-  .topic h3 { font-size: 16px; margin: 0; }
-  .topic p { font-size: 13px; color: #737b7d; line-height: 1.7; }
-  .topic-arrow { color: #b36a4d; }
-
-  .articles { padding-bottom: 120px; }
-  .empty-state { border: 1px solid #e3e3dd; padding: 55px; text-align: center; }
-  .empty-icon { font-size: 27px; color: #c46a46; }
-  .empty-state h3 { font-family: "Newsreader", Georgia, serif; font-size: 29px; font-weight: 400; margin: 20px 0 12px; }
-  .empty-state p { color: #747d80; font-size: 14px; line-height: 1.8; max-width: 530px; margin: 0 auto 28px; }
-  .empty-caption { color: #b36a4d; }
-
-  .closing { background: #202a35; color: #f5f4ef; text-align: center; padding: 90px 20px; }
-  .closing > p { color: #aeb7b8; }
-  .closing h2 { font-size: 52px; line-height: 1.1; margin: 24px 0 0; }
-  .closing h2 em { color: #e3a083; }
-
-  .site-footer { padding: 30px 8%; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
-  .footer-brand { font-weight: 700; font-size: 13px; }
-  .site-footer span, .site-footer a:not(.footer-brand) { color: #737b7d; font-size: 11px; }
-
-  @media (max-width: 760px) {
-    .site-header { height: auto; padding: 22px 6%; align-items: flex-start; gap: 20px; flex-direction: column; }
-    nav { gap: 20px; flex-wrap: wrap; }
-    .hero { padding: 75px 7% 85px; grid-template-columns: 1fr; gap: 45px; }
-    .hero-note { max-width: 460px; }
-    .hero-index { left: 7%; }
-    .section { padding: 75px 7%; }
-    .intro { grid-template-columns: 1fr; gap: 25px; }
-    .section-heading { align-items: flex-start; flex-direction: column; gap: 15px; }
-    .topic { grid-template-columns: 32px 1fr 20px; gap: 12px; }
-    .topic p { grid-column: 2; margin: 0; }
-    .topic-arrow { grid-column: 3; grid-row: 1; }
-    .empty-state { padding: 40px 22px; }
-    .site-footer { padding: 28px 7%; flex-wrap: wrap; }
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
   }
 
-  @media (prefers-reduced-motion: no-preference) {
-    html { scroll-behavior: smooth; }
-    .text-link span, .topic-arrow { transition: transform 180ms ease; }
-    .text-link:hover span, .topic:hover .topic-arrow { transform: translateX(5px); }
+  .topic-number {
+    font: 11px var(--font-mono);
+    color: var(--accent);
+  }
+
+  .topic h3 {
+    font-size: 17px;
+    margin: 0;
+  }
+
+  .topic p {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  .topic-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .topic-tags span {
+    padding: 5px 9px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    color: var(--text-muted);
+    font: 9px var(--font-mono);
+  }
+
+  .topic-arrow {
+    color: var(--accent);
+    transition: transform 180ms ease;
+  }
+
+  .topic:hover .topic-arrow {
+    transform: translate(4px, -4px);
+  }
+
+  /* Artigos */
+
+  .articles {
+    padding-bottom: 110px;
+  }
+
+  .empty-state {
+    border: 1px solid var(--border);
+    padding: 55px;
+    text-align: center;
+  }
+
+  .empty-icon {
+    font-size: 27px;
+    color: var(--accent);
+  }
+
+  .empty-state h3 {
+    font-family: var(--font-editorial);
+    font-size: 29px;
+    font-weight: 400;
+    letter-spacing: normal;
+    margin: 20px 0 12px;
+  }
+
+  .empty-state p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 530px;
+    margin: 0 auto 28px;
+  }
+
+  .empty-caption {
+    color: var(--accent);
+  }
+
+  /* Encerramento */
+
+  .closing {
+    background: var(--code-background);
+    color: #f5f4ef;
+    text-align: center;
+    padding: 85px 20px;
+  }
+
+  .closing > p {
+    color: #aeb7b8;
+  }
+
+  .closing h2 {
+    font-size: clamp(40px, 4vw, 52px);
+    line-height: 1.15;
+    margin: 24px 0;
+  }
+
+  .closing h2 em {
+    color: var(--accent);
+  }
+
+  .closing > span {
+    color: #aeb7b8;
+    font-size: 9px;
+  }
+
+  @media (max-width: 800px) {
+    .hero {
+      padding: 75px 7% 85px;
+      grid-template-columns: 1fr;
+      gap: 45px;
+    }
+
+    .hero-visual {
+      max-width: 520px;
+      width: 100%;
+    }
+
+    .hero-index {
+      left: 7%;
+    }
+
+    .section {
+      padding: 75px 7%;
+    }
+
+    .intro {
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+  }
+
+  @media (max-width: 560px) {
+    .eyebrow {
+      font-size: 8px;
+    }
+
+    .hero h1 {
+      font-size: clamp(43px, 11vw, 56px);
+    }
+
+    .hero-actions {
+      gap: 18px;
+    }
+
+    .section-heading {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .topic {
+      grid-template-columns: 30px 1fr 16px;
+      gap: 12px;
+    }
+
+    .topic p {
+      line-height: 1.6;
+    }
+
+    .empty-state {
+      padding: 40px 22px;
+    }
   }
 </style>

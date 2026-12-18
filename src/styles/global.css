@@ -1,0 +1,126 @@
+
+:root {
+  color-scheme: light;
+
+  --background: #f8f8f6;
+  --surface: #f1f1ed;
+  --surface-raised: #ffffff;
+
+  --text: #202a35;
+  --text-muted: #697178;
+  --border: #e3e3dd;
+
+  --accent: #c46a46;
+  --accent-hover: #a95332;
+
+  --code-background: #202a35;
+  --code-text: #e9ecec;
+
+  --font-body: "DM Sans", sans-serif;
+  --font-editorial: "Newsreader", Georgia, serif;
+  --font-mono: "DM Mono", monospace;
+
+  --content-width: 1280px;
+
+  /*
+   * Centraliza o conteúdo em telas largas.
+   * Em telas menores, mantém pelo menos 24px de margem.
+   */
+  --page-padding: max(
+    24px,
+    calc((100vw - var(--content-width)) / 2)
+  );
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --background: #171d24;
+  --surface: #202a35;
+  --surface-raised: #26323e;
+
+  --text: #f1f0eb;
+  --text-muted: #b1bbc0;
+  --border: #394550;
+
+  --accent: #8bc4d3;
+  --accent-hover: #acdce7;
+
+  --code-background: #111820;
+  --code-text: #e9ecec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.container {
+  width: min(
+    calc(100% - (var(--page-padding) * 2)),
+    var(--content-width)
+  );
+  margin-inline: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+::selection {
+  background: var(--accent);
+  color: white;
+}
+
+@media (max-width: 800px) {
+  :root {
+    --page-padding: 7%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
