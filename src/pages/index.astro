@@ -12,6 +12,8 @@ const readingTime = (body: string) =>
   Math.max(1, Math.ceil(body.trim().split(/\\s+/).length / 220));
 
 const categories = [...new Set(articles.map((article) => article.data.category))];
+const slugify = (value: string) =>
+  value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 ---
 
 <BaseLayout
@@ -92,7 +94,7 @@ const categories = [...new Set(articles.map((article) => article.data.category))
     </div>
     <div class="category-list">
       {categories.map((category, index) => (
-        <a class="category-row" href={`/categorias/${category.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}/`}>
+        <a class="category-row" href={`/categorias/${slugify(category)}/`}>
           <span>{String(index + 1).padStart(2, "0")}</span>
           <h3>{category}</h3>
           <span class="category-arrow" aria-hidden="true">↗</span>
