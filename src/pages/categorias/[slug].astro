@@ -6,7 +6,7 @@ import ArticleCard from "../../components/ArticleCard.astro";
 export async function getStaticPaths() {
   const articles = await getCollection("artigos", ({ data }) => !data.draft);
   const slugify = (value: string) =>
-    value.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
   const categories = [...new Set(articles.map((article) => article.data.category))];
 
