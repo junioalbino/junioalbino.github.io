@@ -3,13 +3,13 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ArticleCard from "../../components/ArticleCard.astro";
 
-const slugify = (value: string) =>
-  value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-
 const readingTime = (body: string) =>
   Math.max(1, Math.ceil(body.trim().split(/\s+/).length / 220));
 
 export async function getStaticPaths() {
+  const slugify = (value: string) =>
+    value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
   const articles = await getCollection("artigos", ({ data }) => !data.draft);
   const tags = [...new Set(articles.flatMap((article) => article.data.tags))];
 
