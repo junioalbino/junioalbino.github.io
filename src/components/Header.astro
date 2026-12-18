@@ -8,14 +8,38 @@ import BrandMark from "./BrandMark.astro";
     <span class="brand-name">Construindo Sistemas</span>
   </a>
   <nav class="desktop-nav" aria-label="Navegação principal">
-    <a href="/#sobre">Sobre</a><a href="/#assuntos">Assuntos</a><a href="/artigos/">Artigos</a><a href="https://github.com/junioalbino" target="_blank" rel="noreferrer">GitHub ↗</a>
+    <a href="/#sobre">Sobre</a>
+    <a href="/#assuntos">Assuntos</a>
+    <a href="/artigos/">Artigos</a>
+    <a href="https://github.com/junioalbino" target="_blank" rel="noreferrer">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/junioalbino/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
   </nav>
-  <div class="header-actions"><ThemeToggle /><details class="mobile-menu">
-    <summary aria-label="Abrir menu de navegação"><span class="menu-open">☰</span><span class="menu-close">✕</span></summary>
-    <nav aria-label="Navegação mobile"><a href="/#sobre">Sobre</a><a href="/#assuntos">Assuntos</a><a href="/artigos/">Artigos</a><a href="https://github.com/junioalbino" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
-  </details></div>
+  <div class="header-actions">
+    <ThemeToggle />
+    <details class="mobile-menu">
+      <summary aria-label="Abrir menu de navegação">
+        <span class="menu-open">☰</span><span class="menu-close">✕</span>
+      </summary>
+      <nav aria-label="Navegação mobile">
+        <a href="/#sobre">Sobre</a>
+        <a href="/#assuntos">Assuntos</a>
+        <a href="/artigos/">Artigos</a>
+        <a href="https://github.com/junioalbino" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/junioalbino/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </nav>
+    </details>
+  </div>
 </header>
 <style>
-.site-header{min-height:86px;padding:0 var(--page-padding);display:flex;align-items:center;justify-content:space-between;gap:28px;border-bottom:1px solid var(--border);background:var(--background);position:relative;z-index:10}.brand{display:flex;align-items:center;gap:12px;flex-shrink:0;text-decoration:none;color:var(--text)}.brand-name{font-size:15px;font-weight:600}.desktop-nav{display:flex;align-items:center;gap:36px}.desktop-nav a,.mobile-menu a{font-size:16px;color:var(--text-muted);text-decoration:none;transition:color 180ms ease}.desktop-nav a:hover,.mobile-menu a:hover{color:var(--accent)}.desktop-nav a:focus-visible,.mobile-menu a:focus-visible,.mobile-menu summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.header-actions{display:flex;align-items:center;gap:14px}.mobile-menu{display:none}
+:global(:root) {
+  --brand-symbol: #0cae9e;
+  --brand-letters: #102b3a;
+}
+:global(:root[data-theme="dark"]) {
+  --brand-symbol: #8bc4d3;
+  --brand-letters: #f1f0eb;
+}
+.site-header{min-height:86px;padding:0 var(--page-padding);display:flex;align-items:center;justify-content:space-between;gap:28px;border-bottom:1px solid var(--border);background:var(--background);position:relative;z-index:10}.brand{display:flex;align-items:center;gap:12px;flex-shrink:0;text-decoration:none;color:var(--text)}.brand-name{font-size:15px;font-weight:600}.desktop-nav{display:flex;align-items:center;gap:28px}.desktop-nav a,.mobile-menu a{font-size:16px;color:var(--text-muted);text-decoration:none;transition:color 180ms ease}.desktop-nav a:hover,.mobile-menu a:hover{color:var(--accent)}.desktop-nav a:focus-visible,.mobile-menu a:focus-visible,.mobile-menu summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.header-actions{display:flex;align-items:center;gap:14px}.mobile-menu{display:none}
+@media(max-width:900px){.site-header{gap:18px}.desktop-nav{gap:18px}.desktop-nav a{font-size:14px}}
 @media(max-width:720px){.site-header{min-height:76px;padding:0 6%;gap:16px}.brand{gap:10px}.brand-name{font-size:14px}.desktop-nav{display:none}.mobile-menu{display:block;position:relative}.mobile-menu summary{list-style:none;cursor:pointer;width:46px;height:46px;display:grid;place-items:center;border:1px solid var(--border);border-radius:50%;font-size:21px;color:var(--text)}.mobile-menu summary::-webkit-details-marker{display:none}.menu-close{display:none}.mobile-menu[open] .menu-open{display:none}.mobile-menu[open] .menu-close{display:inline}.mobile-menu nav{position:absolute;top:58px;right:0;width:250px;padding:12px;display:grid;gap:4px;border:1px solid var(--border);border-radius:10px;background:var(--surface-raised);box-shadow:0 12px 30px #0002}.mobile-menu a{display:flex;align-items:center;min-height:50px;padding:12px 16px;font-size:17px;border-radius:6px}.mobile-menu a:hover{background:var(--surface)}}@media(max-width:380px){.brand-name{font-size:13px}.mobile-menu nav{width:230px}}
 </style>
