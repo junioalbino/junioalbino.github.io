@@ -1,11 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <path d="M17 13 7 32 17 51" fill="none" stroke="#c46a46" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="17" y="41" fill="#202a35" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" letter-spacing="-2.8">CS</text>
-  <path d="M47 13 57 32 47 51" fill="none" stroke="#c46a46" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="#c46a46" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 15 4 32 12 49"/>
+    <path d="M52 15 60 32 52 49"/>
+  </g>
+  <g fill="none" stroke="#202a35" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 22.5C26.8 20.7 24.6 20 22 20c-6.7 0-10.5 4.7-10.5 12s3.8 12 10.5 12c2.7 0 4.9-.8 7-2.5"/>
+    <path d="M48 23.5c-2.1-2.1-4.6-3.2-7.7-3.2-4.2 0-7.1 2.1-7.1 5.5 0 3.2 2.4 4.6 7.3 5.8 5 1.2 7.7 2.7 7.7 6.2 0 3.8-3.4 6.2-8 6.2-3.4 0-6.3-1.2-8.7-3.5"/>
+  </g>
   <style>
     @media (prefers-color-scheme: dark) {
-      text { fill: #f1f0eb; }
-      path { stroke: #8bc4d3; }
+      g:last-of-type { stroke: #f1f0eb; }
+      g:first-of-type { stroke: #8bc4d3; }
     }
   </style>
 </svg>
