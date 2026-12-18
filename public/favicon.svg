@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
-  <rect width="96" height="96" rx="20" fill="#171d24"/>
-  <path d="M29 27 15 48 29 69M67 27 81 48 67 69" fill="none" stroke="#8bc4d3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="29" y="59" fill="#f1f0eb" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="-3">CS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <path d="M17 13 7 32 17 51" fill="none" stroke="#c46a46" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="17" y="41" fill="#202a35" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" letter-spacing="-2.8">CS</text>
+  <path d="M47 13 57 32 47 51" fill="none" stroke="#c46a46" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      text { fill: #f1f0eb; }
+      path { stroke: #8bc4d3; }
+    }
+  </style>
 </svg>
