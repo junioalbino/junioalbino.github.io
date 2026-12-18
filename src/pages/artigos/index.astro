@@ -1,0 +1,52 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ArticleCard from "../../components/ArticleCard.astro";
+
+const articles = (await getCollection("artigos", ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const readingTime = (body: string) =>
+  Math.max(1, Math.ceil(body.trim().split(/\\s+/).length / 220));
+---
+
+<BaseLayout
+  title="Artigos — Construindo Sistemas"
+  description="Artigos, análises e reflexões sobre engenharia de software, arquitetura e construção de sistemas."
+>
+  <section class="listing">
+    <header class="listing-header">
+      <p class="eyebrow">PUBLICAÇÕES · CONHECIMENTO EM CONSTRUÇÃO</p>
+      <h1>Artigos e <em>reflexões.</em></h1>
+      <p class="intro">Ideias, fundamentos e experiências sobre a engenharia por trás dos sistemas de software.</p>
+      <span class="count">{articles.length.toString().padStart(2, "0")} PUBLICAÇÕES</span>
+    </header>
+
+    <div class="article-grid">
+      {articles.map((article) => (
+        <ArticleCard
+          title={article.data.title}
+          description={article.data.description}
+          href={`/artigos/${article.id}/`}
+          category={article.data.category}
+          pubDate={article.data.pubDate}
+          readingTime={readingTime(article.body ?? "")}
+          tags={article.data.tags}
+          sample={article.data.sample}
+        />
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .listing { padding: 76px var(--page-padding) 110px; }
+  .listing-header { max-width: 850px; margin: 0 auto 64px; }
+  .eyebrow, .count { color: var(--accent); font: 10px var(--font-mono); letter-spacing: .08em; }
+  h1 { margin: 22px 0 18px; font: 400 clamp(48px, 7vw, 78px)/1.05 var(--font-editorial); letter-spacing: -.025em; }
+  h1 em { color: var(--accent); font-weight: 400; }
+  .intro { max-width: 650px; color: var(--text-muted); font-size: 17px; line-height: 1.8; }
+  .count { display: inline-block; margin-top: 28px; color: var(--text-muted); }
+  .article-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
+  @media (max-width: 700px) { .listing { padding: 55px 7% 80px; } .article-grid { grid-template-columns: 1fr; } }
+</style>

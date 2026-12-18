@@ -1,0 +1,62 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  href: string;
+  category: string;
+  pubDate: Date;
+  readingTime: number;
+  tags?: string[];
+  featured?: boolean;
+}
+
+const {
+  title,
+  description,
+  href,
+  category,
+  pubDate,
+  readingTime,
+  tags = [],
+  featured = false,
+} = Astro.props;
+
+const date = new Intl.DateTimeFormat("pt-BR", {
+  day: "2-digit",
+  month: "short",
+  year: "numeric",
+}).format(pubDate);
+---
+
+<article class:list={["article-card", { featured }]}>
+  <a class="card-link" href={href}>
+    <div class="card-topline">
+      <span>{category}</span>
+      <span>{date}</span>
+    </div>
+    <h3>{title}</h3>
+    <p>{description}</p>
+    <div class="card-footer">
+      <span>{readingTime} min de leitura</span>
+      {tags.length > 0 && <span class="card-tags">{tags.slice(0, 2).join(" · ")}</span>}
+      <span class="arrow" aria-hidden="true">↗</span>
+    </div>
+  </a>
+</article>
+
+<style>
+  .article-card { min-width: 0; border: 1px solid var(--border); background: var(--background); transition: border-color 180ms ease, transform 180ms ease, background 180ms ease; }
+  .article-card:hover { border-color: var(--accent); transform: translateY(-3px); background: var(--surface-raised); }
+  .card-link { display: flex; flex-direction: column; min-height: 260px; padding: 25px; }
+  .card-topline, .card-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--text-muted); font: 10px var(--font-mono); }
+  .card-topline span:first-child { color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+  h3 { margin: 30px 0 12px; font: 500 28px/1.2 var(--font-editorial); letter-spacing: -.01em; }
+  p { margin: 0; color: var(--text-muted); font-size: 13px; line-height: 1.75; }
+  .card-footer { margin-top: auto; padding-top: 28px; }
+  .card-tags { margin-left: auto; }
+  .arrow { color: var(--accent); font-size: 16px; }
+  .featured .card-link { min-height: 330px; padding: 32px; }
+  .featured h3 { max-width: 650px; font-size: clamp(32px, 4vw, 48px); }
+  .featured p { max-width: 620px; font-size: 15px; }
+  @media (max-width: 600px) { .card-link { min-height: 230px; padding: 20px; } h3 { font-size: 25px; } .featured .card-link { min-height: 280px; padding: 24px; } }
+</style>
