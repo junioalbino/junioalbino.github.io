@@ -1,5 +1,5 @@
 ---
-title: "Software e engenharia de software: construindo o futuro sobre boas práticas"
+title: "Engenharia de software: construindo o futuro sobre boas práticas"
 description: "Uma reflexão sobre o impacto do software na sociedade, os desafios do desenvolvimento e a importância da engenharia de software para construir sistemas sustentáveis."
 pubDate: 2026-12-23
 category: "Engenharia de Software"
@@ -10,8 +10,6 @@ tags:
   - Desenvolvimento de Software
 draft: false
 ---
-
-# Software e engenharia de software: construindo o futuro sobre boas práticas
 
 Há algumas décadas, seria difícil imaginar o quanto o software se tornaria indispensável para a nossa sociedade. Hoje, praticamente tudo ao nosso redor depende dele, desde atividades simples, como fazer compras no supermercado, até operações complexas que envolvem sistemas financeiros e pesquisas científicas.
 
