@@ -32,7 +32,6 @@ const readingTime = (body: string) =>
           pubDate={article.data.pubDate}
           readingTime={readingTime(article.body ?? "")}
           tags={article.data.tags}
-          sample={article.data.sample}
         />
       ))}
     </div>
