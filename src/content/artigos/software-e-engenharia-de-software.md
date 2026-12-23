@@ -195,9 +195,9 @@ Afinal, não estamos apenas construindo sistemas. Estamos construindo parte do f
 
 ## Referências
 
-- [World Health Organization — From loneliness to social connection (2025)](https://www.who.int/publications/i/item/9789240102386)
-- [EMBL-EBI — AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/)
-- [Google DeepMind — AlphaFold](https://deepmind.google/technologies/alphafold/)
-- [David Hooker — Design Principles and Design Patterns](https://web.archive.org/web/20160304000000/http://www.objectmentor.com/resources/articles/Principles_and_Patterns.pdf)
-- [Manifesto Ágil — Princípios por trás do Manifesto Ágil](https://agilemanifesto.org/iso/ptbr/principles.html)
-- [Chalmers University — Time to Pay Up: Technical Debt in Software Development](https://research.chalmers.se/en/publication/252476)
+1. **Impacto social e solidão:** [WHO – From loneliness to social connection (2025)](https://www.who.int/publications/i/item/978240112360/).
+2. **Inteligência artificial na pesquisa científica:** [EMBL-EBI – How can AI and AlphaFold help?](https://www.alphafold.ebi.ac.uk/about).
+3. **Produtividade no desenvolvimento:** [IEEE – How Much Does AI Impact Development Speed? (2025)](https://ieeexplore.ieee.org/document/11121676/).
+4. **Princípios de desenvolvimento ágil:** [Manifesto Ágil – Principles behind the Agile Manifesto](https://agilemanifesto.org/principles.html).
+5. **Dívida técnica e qualidade:** [Chalmers University – Time to Pay Up (2017)](https://research.chalmers.se/en/publication/249507).
+6. **IA na identificação de vulnerabilidades:** [OpenAI – Patch the Planet (2026)](https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/).
