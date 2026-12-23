@@ -4,12 +4,11 @@ description: "Uma reflexão sobre o impacto do software na sociedade, os desafio
 pubDate: 2026-12-23
 category: "Engenharia de Software"
 tags:
-  - engenharia de software
-  - fundamentos
-  - qualidade de software
-  - inteligência artificial
-  - desenvolvimento de software
-draft: true
+  - Fundamentos
+  - Qualidade de Software
+  - Inteligência Artificial
+  - Desenvolvimento de Software
+draft: false
 ---
 
 # Software e engenharia de software: construindo o futuro sobre boas práticas
