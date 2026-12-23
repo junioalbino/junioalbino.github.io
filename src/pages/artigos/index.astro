@@ -7,7 +7,7 @@ const articles = (await getCollection("artigos", ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const readingTime = (body: string) =>
-  Math.max(1, Math.ceil(body.trim().split(/\\s+/).length / 220));
+  Math.max(1, Math.ceil(body.trim().split(/\s+/).length / 220));
 ---
 
 <BaseLayout
@@ -32,7 +32,6 @@ const readingTime = (body: string) =>
           pubDate={article.data.pubDate}
           readingTime={readingTime(article.body ?? "")}
           tags={article.data.tags}
-          sample={article.data.sample}
         />
       ))}
     </div>
