@@ -9,7 +9,7 @@ const articles = (await getCollection("artigos", ({ data }) => !data.draft))
 const featured = articles[0];
 const recentArticles = articles.slice(0, 3);
 const readingTime = (body: string) =>
-  Math.max(1, Math.ceil(body.trim().split(/\\s+/).length / 220));
+  Math.max(1, Math.ceil(body.trim().split(/\s+/).length / 220));
 
 const categories = [...new Set(articles.map((article) => article.data.category))];
 const slugify = (value: string) =>
